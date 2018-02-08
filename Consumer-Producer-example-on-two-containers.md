@@ -26,4 +26,20 @@ Log in nfd-B. On the hosting node type:
 sudo docker exec -it nfd-B bash
 ```
 
-Add a route to an NFD host
+Add to nfd-A a route to nfd-B. On nfd-A type:
+```
+nfdc face create udp://$nfd-B_IP
+```
+The output should look like this:
+```
+face-created id=260 local=udp4://172.17.0.2:6363 remote=udp4://172.17.0.3:6363 persistency=persistent reliability=off
+```
+
+On nfd-A type:
+```
+nfdc route add /example udp://$nfd-B_IP
+```
+The output should look like this:
+```bash
+route-add-accepted prefix=/example nexthop=260 origin=static cost=0 flags=child-inherit expires=never
+```
