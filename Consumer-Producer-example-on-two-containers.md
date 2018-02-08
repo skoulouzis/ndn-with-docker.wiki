@@ -62,3 +62,9 @@ MetaInfo: ContentType: 0, FreshnessPeriod: 10000 milliseconds
 Content: (size: 11)
 Signature: (type: SignatureSha256WithRsa, value_length: 256)
 ```
+
+If no data are send from nfd-B you should see something like this
+```bash
+Sending /example/testApp/randomData?ndn.MustBeFresh=1&ndn.InterestLifetime=2000
+received Nack with reason NoRoute for interest /example/testApp/randomData?ndn.MustBeFresh=1&ndn.InterestLifetime=2000&ndn.Nonce=2055367689
+```
