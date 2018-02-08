@@ -46,7 +46,7 @@ The output should look like this:
 ```
 route-add-accepted prefix=/example nexthop=260 origin=static cost=0 flags=child-inherit expires=never
 ```
-
+This means that nfd-B can send data to nfd-A. However, nfd-A cannot send data to nfd-B. 
 
 # Send message
 
