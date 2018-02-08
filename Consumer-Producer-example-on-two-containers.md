@@ -5,15 +5,20 @@ On the hosting node start NFD A:
 ```
 sudo docker run --name nfd-A nfd
 ```
+or:
+```
+sudo docker start nfd-A
+```
+
 On the hosting node start NFD B:
 ```
 sudo docker run --name nfd-B nfd
 ```
+or:
+```
+sudo docker start nfd-B
+```
 # Get containers' IP addresses
-For nfd-A on the hosting node type:
-```
-sudo docker inspect nfd-A | grep IPAddress
-```
 For nfd-B on the hosting node type:
 ```
 sudo docker inspect nfd-B | grep IPAddress
@@ -21,8 +26,8 @@ sudo docker inspect nfd-B | grep IPAddress
 The output should look like this:
 ```
             "SecondaryIPAddresses": null,
-            "IPAddress": "172.17.0.2",
-                    "IPAddress": "172.17.0.2",
+            "IPAddress": "172.17.0.3",
+                    "IPAddress": "172.17.0.3",
 ```
 
 # Connect containers
