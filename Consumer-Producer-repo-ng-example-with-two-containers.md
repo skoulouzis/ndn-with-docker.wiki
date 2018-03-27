@@ -68,7 +68,7 @@ Log in repo-ng-A. On the hosting node type:
 ```
 sudo docker exec -it repo-ng-A bash
 ```
-On repo-ng-B get the data:
+On repo-ng-A get the data:
 ```
 ndngetfile -v /example/data/1
 ```
